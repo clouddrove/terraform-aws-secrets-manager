@@ -3,7 +3,7 @@ provider "aws" {
 }
 
 locals {
-  region      = "eu-west-1"
+  region      = "ca-central-1"
   name        = "secrets_manager"
   environment = "test"
 }
